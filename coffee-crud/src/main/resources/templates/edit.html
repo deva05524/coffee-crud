@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+<div align="center">
+ <h1>Edit Movie Record</h1>
+ 
+ <form action="/update-coffee" method="post">
+ <input type="hidden" name="id" th:value="${coffee.id}">
+ Name:<input type="text" name="name" th:value="${coffee.name}"><br><br>
+  Description:<input type="text" name="description" th:value="${coffee.description}"><br><br>
+   Image URL:<input type="text" name="imageUrl" th:value="${coffeeimageRrl}"><br><br>
+    Rating:<input type="text" name="ratings" th:value="${coffee.ratings}"><br><br>
+     Menu:
+     <select name="menu" id="">
+      <option value="Frappuccino"></option>
+       <option value="Cappuccino">Cappuccino</option>
+        <option value="Americano">Americano</option>
+         <option value="Mocha">Mocha</option>
+          <option value="Latte">Latte</option>
+      </select><br><br>
+      Addons:
+       <select name="addons" id="">
+      <option value="Sugar"></option>
+       <option value="Whipped Cream">Whipped Cream</option>
+        <option value="Syrups">Syrups</option>
+      </select><br><br>
+       Pastries:
+         <select name="pastries" id="">
+      <option value="Butter Croissant"></option>
+       <option value="BlueBerry MUffin">BlueBerry MUffin</option>
+        <option value="Lemon Cake">Lemon Cake</option>
+         <option value="Chocolate Truffle Cake">Chocolate Truffle Cake</option>
+      </select><br><br>
+ 
+ <button>Update</button>
+ </form>
+ 
+ </div>
+
+</body>
+</html>
